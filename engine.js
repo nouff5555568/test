@@ -11,6 +11,9 @@ var Engine = (function(global) {
     doc.body.appendChild(canvas); // we wouldn't see anything without lines 24/25 and 30
 
 
+
+
+    
     function main() {
         var now = Date.now(),
             dt = (now - lastTime) / 1000;
